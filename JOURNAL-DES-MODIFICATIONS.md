@@ -270,4 +270,5 @@ Ce fichier garde une trace des changements apportés au site. Ajouter une entré
 - Mise à jour du `README.md` pour rappeler de vérifier les droits de diffusion et d'inclure la photo avant publication.
 - Précision du lieu du marché de Noël dans le titre de l'article.
 - Retrait du lieu du titre de l'article pour retrouver une formulation plus courte.
-- Vérification : titre, présence du fichier et ordre des publications contrôlés dans le code ; aucun test navigateur.
+- Harmonisation des liens des articles sur « Lire l'article », sans modifier celui du podcast.
+- Vérification : titre, libellés, présence du fichier et ordre des publications contrôlés dans le code ; aucun test navigateur.
