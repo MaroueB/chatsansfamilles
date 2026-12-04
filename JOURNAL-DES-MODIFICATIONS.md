@@ -263,3 +263,10 @@ Ce fichier garde une trace des changements apportés au site. Ajouter une entré
 - Correction de la couleur du titre « Devenir membre » : il reste vert, seuls les intitulés des formules sont roses.
 - Reformulation de « Son souhait » en « Le souhait de l'association » dans la présentation.
 - Mise à jour du paragraphe sur les autres bénévoles et mise en rose/gras des messages clés sur l'absence de refuge, les familles d'accueil et la seconde chance.
+
+## 2026-12-04
+
+- Ajout dans `index.html` de l'article de L’Éveil de Pont-Audemer avec un lien vers `article.jpeg`, en tête des publications par ordre chronologique.
+- Mise à jour du `README.md` pour rappeler de vérifier les droits de diffusion et d'inclure la photo avant publication.
+- Précision du lieu du marché de Noël dans le titre de l'article.
+- Vérification : titre, présence du fichier et ordre des publications contrôlés dans le code ; aucun test navigateur.

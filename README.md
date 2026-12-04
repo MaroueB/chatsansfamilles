@@ -26,7 +26,7 @@ Le courriel, les numéros de téléphone officiels et la date de publication de 
 - La page précise que les dons financiers financent en priorité les soins vétérinaires et que les dons en nature servent à fournir nourriture et matériel.
 - Parrainage : le principe et le montant de 15 € par mois sont confirmés. Les chats concernés et les modalités de parrainage restent à préciser. Les conditions de famille d'accueil restent à compléter avec l'association.
 - Reçu fiscal : la demande peut se faire par message privé sur Facebook ou via le lien vers les coordonnées dans la section Contact. Le taux de 66 % et les exemples fournis sont confirmés.
-- Articles Actu.fr : deux liens, titres et dates sont intégrés dans l'ordre du plus récent au plus ancien.
+- Presse : l'article de L’Éveil de Pont-Audemer du 24 novembre 2026 ouvre la photo locale `article.jpeg`. Vérifier l'autorisation de diffusion auprès du journal et inclure la photo avant publication. Le podcast et les deux articles Actu.fr suivent, du plus récent au plus ancien.
 - Contact : le courriel `chatsansfamilles@orange.fr` utilise un lien `mailto:`. Cassandra (présidente) et Claire (secrétaire) ont chacune leur numéro affiché avec un lien `tel:`. La page Facebook permet aussi d'écrire en message privé.
 - Présentation : la page indique le statut non lucratif, la date de création, le secteur et les étapes de prise en charge des chats errants communiquées par l'association.
 - Numéro RNA fourni : `W272002242`, affiché dans la section « L'association ».
